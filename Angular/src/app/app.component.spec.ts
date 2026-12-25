@@ -22,4 +22,10 @@ describe('AppComponent', () => {
     expect(app.employees.length).toBeGreaterThan(0);
     expect(app.states.length).toBeGreaterThan(0);
   });
+
+  it('should render the DevExtreme widget', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    expect((fixture.nativeElement as HTMLElement).querySelector('.dx-widget')).toBeTruthy();
+  });
 });
