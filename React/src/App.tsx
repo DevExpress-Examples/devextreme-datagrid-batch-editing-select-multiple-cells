@@ -1,6 +1,6 @@
 import { useCallback, useRef } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import DataGrid, {
   Column,
   Editing,
